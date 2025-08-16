@@ -361,6 +361,27 @@ git fetch origin
 git reset --hard origin/main
 ```
 
+**Wrong remote repository (Permission denied):**
+```bash
+# Check current remote
+git remote -v
+
+# Remove existing remote
+git remote remove origin
+
+# Add correct remote
+git remote add origin https://github.com/yourusername/your-repo.git
+
+# Or change existing remote URL
+git remote set-url origin https://github.com/yourusername/your-repo.git
+
+# Verify the change
+git remote -v
+
+# Push with upstream
+git push -u origin main
+```
+
 ### Useful Aliases
 
 Add these to your Git configuration for shortcuts:
